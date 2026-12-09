@@ -1,6 +1,6 @@
 {
  "provider": "yahoo",
- "run_at": "2026-12-08T05:46:34+00:00",
+ "run_at": "2026-12-09T02:52:59+00:00",
  "instruments": {
   "SWDA": {
    "ok": true,
@@ -50,12 +50,12 @@
   "BTC": {
    "ok": true,
    "rows": 2190,
-   "new_rows": 3
+   "new_rows": 2
   }
  },
  "fx": {
   "ok": true,
-  "asof": "2026-12-07",
+  "asof": "2026-12-08",
   "currencies": [
    "USD"
   ]
