@@ -1,61 +1,61 @@
 {
  "provider": "yahoo",
- "run_at": "2026-12-16T23:30:25+00:00",
+ "run_at": "2026-12-17T21:27:33+00:00",
  "instruments": {
   "SWDA": {
    "ok": true,
-   "rows": 1522,
-   "new_rows": 1
+   "rows": 1523,
+   "new_rows": 2
   },
   "VWCE": {
    "ok": true,
-   "rows": 1522,
-   "new_rows": 1
+   "rows": 1523,
+   "new_rows": 2
   },
   "CSSPX": {
    "ok": true,
-   "rows": 1522,
-   "new_rows": 1
+   "rows": 1523,
+   "new_rows": 2
   },
   "EIMI": {
    "ok": true,
-   "rows": 1522,
-   "new_rows": 1
+   "rows": 1523,
+   "new_rows": 2
   },
   "SEGA": {
    "ok": true,
-   "rows": 1522,
-   "new_rows": 1
+   "rows": 1523,
+   "new_rows": 2
   },
   "SGLD": {
    "ok": true,
-   "rows": 1522,
-   "new_rows": 1
+   "rows": 1523,
+   "new_rows": 2
   },
   "ENEL": {
    "ok": true,
-   "rows": 1524,
-   "new_rows": 1
+   "rows": 1525,
+   "new_rows": 2
   },
   "ISP": {
    "ok": true,
-   "rows": 1524,
-   "new_rows": 1
+   "rows": 1525,
+   "new_rows": 2
   },
   "AAPL": {
    "ok": true,
    "rows": 1506,
-   "new_rows": 2
+   "new_rows": 1
   },
   "BTC": {
    "ok": true,
    "rows": 2191,
-   "new_rows": 0
+   "new_rows": 1
   }
  },
  "fx": {
   "ok": true,
-  "asof": "2026-12-16",
+  "asof": "2026-12-17",
   "currencies": [
    "USD"
   ]
