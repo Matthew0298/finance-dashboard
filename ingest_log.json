@@ -1,6 +1,6 @@
 {
  "provider": "yahoo",
- "run_at": "2026-12-22T22:20:36+00:00",
+ "run_at": "2026-12-23T22:05:55+00:00",
  "instruments": {
   "SWDA": {
    "ok": true,
@@ -35,16 +35,16 @@
   "ENEL": {
    "ok": true,
    "rows": 1525,
-   "new_rows": 2
+   "new_rows": 1
   },
   "ISP": {
    "ok": true,
    "rows": 1525,
-   "new_rows": 2
+   "new_rows": 1
   },
   "AAPL": {
    "ok": true,
-   "rows": 1506,
+   "rows": 1505,
    "new_rows": 1
   },
   "BTC": {
@@ -55,7 +55,7 @@
  },
  "fx": {
   "ok": true,
-  "asof": "2026-12-22",
+  "asof": "2026-12-23",
   "currencies": [
    "USD"
   ]
