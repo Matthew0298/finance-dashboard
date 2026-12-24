@@ -1,51 +1,51 @@
 {
  "provider": "yahoo",
- "run_at": "2026-12-23T22:05:55+00:00",
+ "run_at": "2026-12-24T22:09:14+00:00",
  "instruments": {
   "SWDA": {
    "ok": true,
    "rows": 1521,
-   "new_rows": 1
+   "new_rows": 0
   },
   "VWCE": {
    "ok": true,
    "rows": 1521,
-   "new_rows": 1
+   "new_rows": 0
   },
   "CSSPX": {
    "ok": true,
    "rows": 1521,
-   "new_rows": 1
+   "new_rows": 0
   },
   "EIMI": {
    "ok": true,
    "rows": 1521,
-   "new_rows": 1
+   "new_rows": 0
   },
   "SEGA": {
    "ok": true,
    "rows": 1521,
-   "new_rows": 1
+   "new_rows": 0
   },
   "SGLD": {
    "ok": true,
    "rows": 1521,
-   "new_rows": 1
+   "new_rows": 0
   },
   "ENEL": {
    "ok": true,
    "rows": 1525,
-   "new_rows": 1
+   "new_rows": 0
   },
   "ISP": {
    "ok": true,
    "rows": 1525,
-   "new_rows": 1
+   "new_rows": 0
   },
   "AAPL": {
    "ok": true,
-   "rows": 1505,
-   "new_rows": 1
+   "rows": 1506,
+   "new_rows": 2
   },
   "BTC": {
    "ok": true,
@@ -55,7 +55,7 @@
  },
  "fx": {
   "ok": true,
-  "asof": "2026-12-23",
+  "asof": "2026-12-24",
   "currencies": [
    "USD"
   ]
