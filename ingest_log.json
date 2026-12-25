@@ -1,6 +1,6 @@
 {
  "provider": "yahoo",
- "run_at": "2026-12-24T22:09:14+00:00",
+ "run_at": "2026-12-25T22:06:51+00:00",
  "instruments": {
   "SWDA": {
    "ok": true,
@@ -45,7 +45,7 @@
   "AAPL": {
    "ok": true,
    "rows": 1506,
-   "new_rows": 2
+   "new_rows": 0
   },
   "BTC": {
    "ok": true,
